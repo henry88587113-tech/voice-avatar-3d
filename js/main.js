@@ -288,11 +288,11 @@ function sparkleBurst(pos, count = 14) {
     p.vx = (Math.random() - 0.5) * 2.8;
     p.vy = 1.2 + Math.random() * 1.8;
     p.vz = (Math.random() - 0.5) * 1.2;
-    p.size = 0.09 + Math.random() * 0.11;
+    p.size = 0.055 + Math.random() * 0.075;
     p.sp.position.set(
-      pos.x + (Math.random() - 0.5) * 0.45,
-      pos.y + (Math.random() - 0.5) * 0.3,
-      pos.z + (Math.random() - 0.5) * 0.3
+      pos.x + (Math.random() - 0.5) * 0.8,
+      pos.y + (Math.random() - 0.5) * 0.55,
+      pos.z + (Math.random() - 0.5) * 0.4
     );
     p.sp.material.color.setHex(SPARK_COLORS[Math.floor(Math.random() * SPARK_COLORS.length)]);
     p.sp.visible = true;
