@@ -285,14 +285,14 @@ function sparkleBurst(pos, count = 14) {
   for (const p of sparkles) {
     if (p.life > 0) continue;
     p.life = p.max = 0.55 + Math.random() * 0.5;
-    p.vx = (Math.random() - 0.5) * 1.8;
-    p.vy = 1.0 + Math.random() * 1.6;
-    p.vz = (Math.random() - 0.5) * 1.8;
-    p.size = 0.14 + Math.random() * 0.16;
+    p.vx = (Math.random() - 0.5) * 2.8;
+    p.vy = 1.2 + Math.random() * 1.8;
+    p.vz = (Math.random() - 0.5) * 1.2;
+    p.size = 0.09 + Math.random() * 0.11;
     p.sp.position.set(
-      pos.x + (Math.random() - 0.5) * 0.25,
-      pos.y + (Math.random() - 0.5) * 0.2,
-      pos.z + (Math.random() - 0.5) * 0.25
+      pos.x + (Math.random() - 0.5) * 0.45,
+      pos.y + (Math.random() - 0.5) * 0.3,
+      pos.z + (Math.random() - 0.5) * 0.3
     );
     p.sp.material.color.setHex(SPARK_COLORS[Math.floor(Math.random() * SPARK_COLORS.length)]);
     p.sp.visible = true;
@@ -324,7 +324,7 @@ if (controller) {
     rig.armL.hand.getWorldPosition(_v);
     rig.armR.hand.getWorldPosition(_v2);
     _v.lerp(_v2, 0.5);
-    sparkleBurst(_v, 9);
+    sparkleBurst(_v, 6);
   };
 }
 
